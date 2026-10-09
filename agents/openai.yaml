@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slack Task Follow-up"
+  short_description: "Return Slack replies to the owning Codex session"
+  default_prompt: "Use $slack-task-followup to watch an authorized Slack task thread and bring replies back to this Codex session."

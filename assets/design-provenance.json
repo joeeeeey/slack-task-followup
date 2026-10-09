@@ -1,0 +1,15 @@
+{
+  "authoring_tool": "Claude CLI",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "exit": 0,
+  "duration_seconds": 305,
+  "parent_svg_edits": false,
+  "validation": "XML, Chromium multi-frame, reduced-motion, image-context and 24/48/128px logo renders",
+  "sha256": {
+    "logo-dark.svg": "c66301d5d30bb1f12bffb650f57080379ae63685dd88f62de9856e396cfaf4f7",
+    "logo-mono.svg": "8e6423bf6c92b2c31747c689ea492f93bc12bf045f883dc05ae59291c87b8375",
+    "logo.svg": "27c8ae7776854947a86f758bb45014a13fcc624f728f644940296dba2484a715",
+    "workflow.svg": "f0c36c0c388c1cece403008780d673b0c4fa6086c375a07832bac95a386b3d8f"
+  }
+}

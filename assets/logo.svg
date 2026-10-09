@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="slf-t slf-d">
+  <title id="slf-t">Slack Task Follow-up logo</title>
+  <desc id="slf-d">A speech bubble containing a return-loop arrow around a center anchor dot, for an independent open-source skill.</desc>
+  <rect x="8" y="8" width="112" height="112" rx="32" fill="#6D4AFF"/>
+  <path d="M48 32H80A18 18 0 0 1 98 50V68A18 18 0 0 1 80 86H58L36 104L40 85A18 18 0 0 1 30 68V50A18 18 0 0 1 48 32Z" fill="#FFF8EC"/>
+  <path d="M71 46.9A14 14 0 1 1 57 46.9" fill="none" stroke="#FF6B57" stroke-width="8" stroke-linecap="round"/>
+  <path d="M60 52.1L54 41.7L64.8 42.4Z" fill="#FF6B57" stroke="#FF6B57" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="64" cy="59" r="4.5" fill="#14C795"/>
+</svg>
