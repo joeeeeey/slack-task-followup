@@ -4,7 +4,7 @@
 <p align="center"><strong>Keep working. Let the reply find its way back.</strong></p>
 <p align="center">A lightweight Slack watcher for the Codex session that already owns your task.</p>
 
-<p align="center"><a href="https://github.com/joeeeeey/slack-task-followup/actions/workflows/test.yml"><img src="https://github.com/joeeeeey/slack-task-followup/actions/workflows/test.yml/badge.svg" alt="Tests"></a> <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python 3.10+"> <img src="https://img.shields.io/badge/delivery-Codex%20queue-7357ff" alt="Codex queue delivery"> <img src="https://img.shields.io/badge/license-MIT-mint" alt="MIT license"></p>
+<p align="center"><a href="https://github.com/joeeeeey/slack-task-followup/actions/workflows/test.yml"><img src="https://github.com/joeeeeey/slack-task-followup/actions/workflows/test.yml/badge.svg" alt="Tests"></a> <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python 3.10+"> <img src="https://img.shields.io/badge/delivery-Codex%20queue-7357ff" alt="Codex queue delivery"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0%20(MIT%20%2B%20NO%20CLAUDE)-mint" alt="MITNC-1.0 (MIT + NO CLAUDE) license"></a></p>
 
 ![A reply travels from a scoped Slack thread through a lightweight watcher and durable outbox to the same Codex session, while independent work continues](assets/workflow.svg)
 
@@ -160,5 +160,5 @@ Logo and workflow SVG authored with **Claude Sonnet 5.5**, then rendered and che
 in Chromium, including reduced motion and small-logo sizes. The original mark is
 independent of Slack's official brand. [Design notes](assets/notes.md).
 
-MIT © 2026 Joey Jiang. Independent community project; not affiliated with or endorsed
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) © 2026 Joey Jiang. Independent community project; not affiliated with or endorsed
 by Slack, OpenAI, Anthropic or Cursor.
